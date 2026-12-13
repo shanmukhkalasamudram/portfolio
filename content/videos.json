@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "url": "https://youtube.com/shorts/SnH0Gep-PRo",
+      "title": "RDF is not a file format — the same fact in Turtle, JSON-LD and XML",
+      "type": "short",
+      "published": "2026-12-13T13:00:35+00:00"
+    },
+    {
+      "url": "https://youtube.com/shorts/fJkRUxpmBuM",
+      "title": "What an RDF file actually looks like — triples, IRIs and why two files merge",
+      "type": "short",
+      "published": "2026-12-12T13:00:28+00:00"
+    },
+    {
       "url": "https://youtube.com/shorts/B8o3IvPYRp4",
       "title": "Why we still need RAG when models read whole books",
       "type": "short",
