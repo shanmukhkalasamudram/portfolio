@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "url": "https://youtube.com/shorts/LYlZsOhZftE",
+      "title": "What is RDF inference?",
+      "type": "short",
+      "published": "2026-12-19T13:00:30+00:00"
+    },
+    {
+      "url": "https://youtube.com/shorts/wN-cdrGLveI",
+      "title": "What are RDF prefixes?",
+      "type": "short",
+      "published": "2026-12-17T13:00:09+00:00"
+    },
+    {
+      "url": "https://youtube.com/shorts/WJGgyxlbSTc",
+      "title": "How to query a Turtle file",
+      "type": "short",
+      "published": "2026-12-16T13:00:28+00:00"
+    },
+    {
+      "url": "https://youtube.com/shorts/WcZrSAnzu7M",
+      "title": "What is SPARQL",
+      "type": "short",
+      "published": "2026-12-15T13:00:37+00:00"
+    },
+    {
+      "url": "https://youtube.com/shorts/f1RutkZ3AmU",
+      "title": "Where an ontology actually earns its keep — two systems, one customer",
+      "type": "short",
+      "published": "2026-12-14T13:00:02+00:00"
+    },
+    {
       "url": "https://youtube.com/shorts/SnH0Gep-PRo",
       "title": "RDF is not a file format — the same fact in Turtle, JSON-LD and XML",
       "type": "short",
