@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "url": "https://youtube.com/shorts/9ZrUADtvtho",
+      "title": "How to turn a SQL table into RDF",
+      "type": "short",
+      "published": "2026-12-25T13:00:06+00:00"
+    },
+    {
+      "url": "https://youtube.com/shorts/MfRZ_pcx_5c",
+      "title": "What is owl:sameAs?",
+      "type": "short",
+      "published": "2026-12-24T13:00:31+00:00"
+    },
+    {
+      "url": "https://youtube.com/shorts/VuoBohy4GGs",
+      "title": "What is a federated SPARQL query?",
+      "type": "short",
+      "published": "2026-12-23T13:00:13+00:00"
+    },
+    {
+      "url": "https://youtube.com/shorts/jfYmV_a6miw",
+      "title": "What is JSON-LD?",
+      "type": "short",
+      "published": "2026-12-22T13:30:34+00:00"
+    },
+    {
       "url": "https://youtube.com/shorts/LYlZsOhZftE",
       "title": "What is RDF inference?",
       "type": "short",
